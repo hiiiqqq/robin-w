@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Robin Williams — Product Designer</title>
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #13131e;
+      color: #ffffff;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero-container {
+      display: flex;
+      min-height: 100vh;
+      width: 100%;
+    }
+
+    .left-column {
+      width: 38%;
+      background-color: #000000;
+      padding: 40px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      color: #ffffff;
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+
+    .photo-wrapper {
+      position: absolute;
+      bottom: 0;
+      right: -120px; 
+      width: 480px;
+      height: 75vh;
+      max-height: 620px;
+      z-index: 10;
+      overflow: hidden;
+    }
+
+    .photo-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: brightness(0.9) contrast(1.05); 
+    }
+
+
+    .right-column {
+      width: 62%;
+      background-color: #13131e;
+      padding: 40px 80px 80px 180px; 
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .header-nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+    .menu {
+      display: flex;
+      gap: 35px;
+    }
+
+    .menu-link {
+      color: #838390;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 500;
+      transition: color 0.2s ease;
+    }
+
+    .menu-link:hover {
+      color: #ffffff;
+    }
+
+    .menu-link.active {
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .contact-btn {
+      background-color: #5e17eb;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 16px 36px;
+      border-radius: 4px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: #4b10c2;
+    }
+
+    .contact-btn:active {
+      transform: scale(0.97);
+    }
+
+    .hero-content {
+      margin-top: auto;
+      margin-bottom: auto;
+      max-width: 640px;
+    }
+
+    .main-title {
+      font-size: 64px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: -1.5px;
+      margin-bottom: 30px;
+    }
+
+    .main-title span.grey-text {
+      color: #616172; 
+    }
+
+    .sub-text {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.7;
+      color: #a3a3b3;
+      max-width: 480px;
+    }
+
+
+    @media (max-width: 1200px) {
+      .right-column {
+        padding-left: 120px;
+      }
+      .photo-wrapper {
+        width: 380px;
+        right: -80px;
+      }
+      .main-title {
+        font-size: 48px;
+      }
+    }
+
+    @media (max-width: 992px) {
+      .hero-container {
+        flex-direction: column;
+      }
+      
+      .left-column {
+        width: 100%;
+        min-height: auto;
+        padding: 30px 24px;
+      }
+
+      .photo-wrapper {
+        position: relative;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: 400px;
+        max-height: none;
+        margin-top: 30px;
+        border-radius: 12px;
+      }
+
+      .right-column {
+        width: 100%;
+        padding: 40px 24px;
+      }
+
+      .header-nav {
+        margin-bottom: 50px;
+        flex-direction: column-reverse;
+        gap: 24px;
+        align-items: flex-start;
+      }
+
+      .menu {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .contact-btn {
+        align-self: flex-end;
+      }
+
+      .main-title {
+        font-size: 38px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hero-container">
+    
+    <div class="left-column">
+      <a href="#" class="logo">Robin.W</a>
+      
+      <div class="photo-wrapper">
+        <img src="banner.png" alt="Robin Williams">
+      </div>
+    </div>
+
+    <div class="right-column">
+      
+      <header class="header-nav">
+        <nav class="menu">
+          <a href="#" class="menu-link active">Experience</a>
+          <a href="#" class="menu-link">Work</a>
+          <a href="#" class="menu-link">Photography</a>
+        </nav>
+        <a href="#" class="contact-btn">Contact</a>
+      </header>
+
+      <div class="hero-content">
+        <h1 class="main-title">
+          I'm Robin Williams.<br>
+          A Product Designer<br>
+          <span class="grey-text">based in Italy.</span>
+        </h1>
+        <p class="sub-text">
+          I'm probably the most passionate designer you will ever get to work with. If you have a great project that needs some amazing skills, I'm your guy.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
